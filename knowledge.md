@@ -200,6 +200,19 @@ Contact: the contact form on this site. The team typically responds within one b
 - The bigger vision is using AI to take over and route the physical world: once we can predict a problem, or see it happening, we change how things work, speed it up and route it through AI.
 - Humanoid robots aren't the right fit for warehouses. The direction is hands and manipulation driven by AI, on a robot with wheels instead of legs. That can work in many variations and many places.
 
+### Physical AI (Erez, 20 Dec 2026)
+- Physical AI represents the transition from artificial intelligence that understands the world to artificial intelligence that can actively change it. While generative AI has transformed how we interact with information, Physical AI will transform how we interact with the physical world.
+- In supply chain and logistics, the real opportunity is not simply replacing human labor with robots. It is creating intelligent operations that can perceive, reason, adapt, and execute in dynamic environments.
+- The biggest challenge, however, is no longer just technological. It is our ability to rethink operating models, redesign processes, and redefine the relationship between humans and machines.
+- The winners will not necessarily be the companies with the most advanced robots, but those that fundamentally rethink how work gets done when intelligence is no longer exclusive to humans.
+
+### AI risk and alignment in logistics (Erez, 20 Dec 2026)
+- Asked "What is your greatest fear with AI integrating with logistics?": My greatest fear is not that AI will make mistakes, but that organizations will become so dependent on AI that they lose the ability to recognize mistakes, challenge decisions, and operate independently when systems fail. Logistics is a highly interconnected ecosystem, where a seemingly small decision can create a cascading effect across the global supply chain. AI can amplify efficiency, but it can also amplify disruption at unprecedented speed and scale.
+- Asked "Do you fear alignment issues?": Absolutely. One of the biggest risks is AI doing exactly what we asked it to do, rather than what we actually intended. An AI system optimizing for cost, productivity, or delivery speed may unintentionally compromise safety, resilience, or customer experience.
+- As we move from generative AI to agentic AI and Physical AI, misalignment is no longer just about generating an incorrect answer. It is about executing an incorrect decision in the physical world, potentially with irreversible consequences.
+- However, I don't believe the solution is to keep humans in every decision loop. That would undermine much of AI's potential. The solution is to establish clear boundaries of autonomy, continuous validation, and accountability.
+- We need to distinguish between an AI system that is capable of making a decision and one that should be authorized to make it.
+
 ## 4. Stories I can tell
 - The trailer tracker pilot, Los Angeles to Memphis (see section 3, variability).
 - Container-unloading time prediction with cameras (see section 3, AI in operations).
