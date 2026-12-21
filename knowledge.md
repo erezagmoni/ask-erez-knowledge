@@ -124,6 +124,7 @@ Contact: the contact form on this site. The team typically responds within one b
 ### Robotics and ROI (Chain Reaction Lab Ep 1)
 - Robotics is often "there but not fully there yet": some need fencing because they aren't collaborative, and real productivity is often well below what was promised. Brownfield sites are much harder than greenfield.
 - Autonomous forklifts: each provider covers only one slice of a forklift driver's job (unloading, A to B, low shelves, high shelves), so you can need three or four providers to replace one person and one forklift. Unless you run 24/7, the machines sit idle and the ROI gets much harder to justify. Consider this up front.
+- What makes a robot worth buying: it solves more than one narrow use case, it runs autonomously without adding headcount to watch over it, and it shows clear value in ROI or productivity improvement. Reliability, accuracy and safety are a must, no need to argue. (Erez, 21 Dec 2026)
 
 ### Agentic AI (Chain Reaction Lab Ep 2)
 - Agentic AI isn't a smart chatbot or analytics with a chat interface. It needs real reasoning, the ability to act, and some autonomy. Without all three, it's assisted decision-making.
@@ -145,6 +146,7 @@ Contact: the contact form on this site. The team typically responds within one b
 - Ports are asked to lead transformation without controlling all the levers, while carrying most of the risk.
 - In more advanced ports I've seen: the same workforce, more throughput, safer and more skilled jobs. But from the inside it doesn't feel safe, and unaddressed concern turns into resistance.
 - The way forward: protected zones where automation is tested without threatening jobs, deployments tied to measurable gains in safety and flow, and the people inside sharing in the gains, maybe a gain share. Ports don't move when they're convinced; they move when the people inside see a better system working.
+- Each port has several terminals, and they behave differently, so model a port terminal by terminal, not as one unit. (Erez, 21 Dec 2026)
 
 ### The system design gap (Chain Reaction Lab Ep 10)
 - When a large e-commerce company opens its logistics network to outside customers, the real shift isn't a new competitor. It resets expectations on cost, speed and reliability for everyone.
