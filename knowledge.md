@@ -89,6 +89,15 @@ Contact: the contact form on this site. The team typically responds within one b
 ### Smart warehouse, the big picture
 - Smart warehousing depends on connecting people, processes and platforms, not only buying technology. Warehouses are moving from cost centers to strategic value hubs: robotics gives speed, digital tools give intelligence, sustainability gives long-term viability.
 
+### Smart warehousing (Supply & Demand Chain Executive article, June 2025)
+- Warehouses were long seen as the engine room of logistics. Shifting consumer expectations, labor shortages and environmental pressure have put them at the forefront of innovation.
+- A smart warehouse goes beyond automating tasks: it connects intelligent systems across the physical and digital sides of the operation to raise efficiency, accuracy and environmental responsibility. It rests on three pillars: robotics and automation, digital solutions, and sustainability.
+- Robotics is the foundation. Autonomous mobile robots and robotic picking arms are becoming essential for throughput and flexibility, as the MIT Center for Transportation & Logistics report "The Warehouse of the Future" (2024) also describes. They work with high precision and little downtime, and free people for more valuable work.
+- Unlike traditional industrial robots that work in isolation, collaborative robots work side by side with people, helping with picking, lifting and navigating complex paths, and reducing physical strain. They fit dynamic operations, or places where full automation isn't viable. With proper training, people and robots become a partnership that improves both productivity and safety.
+- Computer vision cuts errors and speeds up work, especially in high-volume facilities, and it also reduces packaging mistakes.
+- Digital twins move a warehouse from reactive to predictive control, which keeps it agile when the supply chain is volatile. They can also simulate energy use and emissions before a new workflow goes live, so operational and environmental goals line up.
+- The pieces have to talk to each other: interoperable systems let the WMS, robotics and energy management tools share data. The result isn't just a faster facility, but one that is resilient, adaptable and sustainable.
+
 ### Added Dec 18, 2026 from vlogs, interviews and articles
 
 ### Innovation scales by design (Chain Reaction Lab Ep 5, 6, 7)
